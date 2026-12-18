@@ -8,3 +8,5 @@
 /Fritzing Schematics/**/*.svg
 /CV_Templates/.ipynb_checkpoints
 
+
+/Simulink templates/slprj/
