@@ -13,7 +13,7 @@ distraction_xy = [3,3];
 %initialises the four key mining positions and the distraction position
 %all are measured [x,y] with regards to the bottom left corner in (m)
 %for MVP there is only one distraction pos but more may be added here later
-PosError_Threshold = 0.01;
+PosError_Threshold = 0.001;
 %acceptable error in positioning the ball x and y in (m)
-AngleError_Threshold = 0.01;
+AngleError_Threshold = 0.02;
 %acceptable error is the direction the ball is facing in (rad)
